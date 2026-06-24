@@ -1,0 +1,25 @@
+# API key files
+deepseek_api
+deepseek_api.txt
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Model weights (too large for GitHub)
+bigfive_service/bigfive_models/
+bigfive_service/bert_model/
+
+# Node
+personality_portrait_web/node_modules/
+personality_portrait_web/dist/
+
+# IDE
+.idea/
+.vscode/

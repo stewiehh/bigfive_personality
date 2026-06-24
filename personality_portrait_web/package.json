@@ -1,0 +1,18 @@
+{
+  "name": "personality_portrait_web",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "predev": "pip install -r requirements.txt -q",
+    "dev": "concurrently -n vite,bigfive,extract,image -c blue,magenta,green,yellow \"vite\" \"python run_bigfive.py\" \"python extract_api.py\" \"python image_api.py\"",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "concurrently": "^10.0.1",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.12"
+  }
+}
